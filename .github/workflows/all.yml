@@ -14,4 +14,4 @@ permissions:
 
 jobs:
   checks:
-    uses: grafana/k6-ci/.github/workflows/all.yml@ff52ff5a1bd66bbe77bc9ed95e4fadedb3339f0f # main
+    uses: grafana/k6-ci/.github/workflows/all.yml@1b38ef40d93487b05093a31ac40ce848815e0ce7 # main
